@@ -1,5 +1,3 @@
-# REQUERIMIENTOS (SofTex)
-
 ## MÓDULO 1 : Cuentas y Administración de Usuarios
 * Registro de Usuarios del Sistema
 * Mantenimiento de Usuarios del sistema
